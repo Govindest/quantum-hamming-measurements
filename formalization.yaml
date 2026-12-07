@@ -6,9 +6,8 @@ project:
     measurement, the exact fixed schedule length is 2r+1 for every r at least 3.
     The construction also preserves the clean data on bit-only faults.
   license: Apache-2.0
-  # Fill with approved human formalization credit and responsibility before hosted use.
-  authors: []
-  responsible_maintainers: []
+  authors: [Govind Ramanan]
+  responsible_maintainers: [Govind Ramanan]
 classification:
   arxiv: [quant-ph, math.CO]
 sources:
@@ -30,7 +29,12 @@ automation:
   methods:
     - method: agent
       framework: MathLab
-  notes: AI agents substantively developed the construction, proof, formalization, experimental verification, and independent reconstruction.
+  notes: >-
+    Govind Ramanan directed the research program, selected problems, coordinated
+    the AI-assisted workflows, and takes responsibility as maintainer. The
+    human credit records that role. AI agents contributed substantively to the
+    construction, proof, formalization, computational verification, and
+    independent reconstruction.
 alignment:
   namespace: MathLab.Hamming
   statements:

@@ -1,6 +1,6 @@
 # Optimal fixed measurement schedules for quantum Hamming codes
 
-A MathLab research note and Lean proof. Release and registration metadata are staged for approval.
+A MathLab research note and Lean proof.
 
 For every rank (r \ge 3), exactly (2r+1) fixed Pauli stabilizer measurement bits are required in the following site-support model. The syndrome space is `(F₂^r)²`. The three nonidentity Pauli errors at site `a ≠ 0` have syndromes `(a,0)`, `(0,a)`, and `(a,a)`. A schedule is the ordered evaluation of binary linear forms on this space. A fault-free input error supplies its full word. An internal fault on clean input supplies zeros before the faulty measurement, an arbitrary bit at that measurement, and the subsequent word for a residual error of weight at most one. The decoder corrects every fault-free input exactly. After an internal fault it leaves at most one site in error.
 
@@ -33,4 +33,6 @@ The Lean recurrence starts from rank two and rank three. Its rank-two gadget is 
 
 MathLab is the project label. Govind Ramanan directed the research program, selected research problems, and coordinated AI-assisted investigation and verification. Substantive AI-agent work included schedule search, the gluing proof, independent proof reconstruction, the circuit-support analysis, the explicit-decoder connection, formalization, and reproducibility code. See the cited sources for prior problem statements, syndrome conventions, constructions, and the measurement primitive.
 
-Apache-2.0 for original MathLab source is proposed, subject to confirmation of rights and release approval. Dependency licenses remain applicable. Contributor and responsible-maintainer metadata, any hosted verification, and registry intake are subject to their respective approval and eligibility requirements.
+Govind Ramanan serves as the responsible maintainer of the Lean formalization. The human credit in `formalization.yaml` records formalization responsibility. The research note uses MathLab as its project label and has no scholarly byline.
+
+The original MathLab Lean code is licensed under [Apache-2.0](LICENSE). This grant covers the Lean code. Scholarly text and other materials retain their respective rights. Third-party dependencies retain their own licenses and notices.
