@@ -1,0 +1,47 @@
+version: v0.4
+project:
+  name: Optimal fixed measurement schedules for quantum Hamming codes
+  description: >-
+    In a binary syndrome model with an arbitrary bit at the single faulty
+    measurement, the exact fixed schedule length is 2r+1 for every r at least 3.
+    The construction also preserves the clean data on bit-only faults.
+  license: Apache-2.0
+  # Fill with approved human formalization credit and responsibility before hosted use.
+  authors: []
+  responsible_maintainers: []
+classification:
+  arxiv: [quant-ph, math.CO]
+sources:
+  - title: Short Shor-style syndrome sequences
+    type: paper
+    id: https://arxiv.org/abs/2008.05051
+    relationship: adapts
+    note: Formalizes a fixed-schedule site-support model of Open Problem 1. The physical circuit correspondence is separate.
+  - title: Towards Minimal Fault-tolerant Error-Correction Sequence with Quantum Hamming Codes
+    type: paper
+    id: https://arxiv.org/abs/2601.10042v1
+    relationship: adapts
+    note: Uses the Hamming syndrome encoding and ordered residual-fault model. The recurrence covers all ranks and both possible current bits.
+status:
+  scope: Complete abstract decoder optimum for every rank at least three.
+  sorry_count: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+automation:
+  methods:
+    - method: agent
+      framework: MathLab
+  notes: AI agents substantively developed the construction, proof, formalization, experimental verification, and independent reconstruction.
+alignment:
+  namespace: MathLab.Hamming
+  statements:
+    - lean: MathLab.Hamming.exactOptimum
+      module: Solution
+      status: proved
+review:
+  status: Verified locally by Lean.
+  notes: >-
+    The full abstract theorem and its decoder bridge pass Lean 4.36.0.
+    A separately reconstructed written argument, supported by axiom-free Boolean
+    cat support lemmas, connects the model to an ideal verified-cat circuit
+    under single-location Pauli faults. Circuit-level
+    correspondence and human peer review are not claimed as kernel verified.
